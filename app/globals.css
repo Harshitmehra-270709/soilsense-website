@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Controls page background */
+    --background: 0 0% 100%;
+    /* Controls text color */
+    --foreground: 25 15% 15%;
+    /* Controls button color - using earth green */
+    --primary: 95 35% 45%;
+    /* Controls filled button text color */
+    --primary-foreground: 0 0% 98%;
+    /* Component variables */
+    --card: 0 0% 100%;
+    --card-foreground: 25 15% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 15% 15%;
+    --secondary: 45 25% 90%;
+    --secondary-foreground: 25 15% 15%;
+    --muted: 45 25% 90%;
+    --muted-foreground: 25 8% 45%;
+    --accent: 95 35% 85%;
+    --accent-foreground: 25 15% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 360 100% 82.8%;
+    --success: 95 35% 45%;
+    --success-foreground: 0 0% 98%;
+    --border: 45 25% 85%;
+    --input: 45 25% 85%;
+    --ring: 95 35% 45%;
+    --chart-1: 95 35% 45%;
+    --chart-2: 45 65% 55%;
+    --chart-3: 25 45% 35%;
+    --chart-4: 65 45% 65%;
+    --chart-5: 35 55% 45%;
+    --radius: 0.5rem;
+
+    /* Spacing variables */
+    --inset: min(2vw, 1.5rem);
+    --sides: 1rem;
+    --footer-safe-area: calc(var(--inset) * 2 + 1.5rem + theme("spacing.9"));
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 25 15% 8%;
+    --foreground: 0 0% 95%;
+    --primary: 95 35% 55%;
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+  }
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(200%);
+    opacity: 0;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
